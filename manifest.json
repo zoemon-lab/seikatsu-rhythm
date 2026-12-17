@@ -1,0 +1,27 @@
+{
+  "name": "セイカツリズム｜すいみん・スマホ・朝ごはんの記録",
+  "short_name": "セイカツリズム",
+  "description": "記録：ねた時刻・起きた時刻（前の日の続きで自動入力）、スマホ・ゲーム・動画の時間、朝ごはん（主食・おかず・野菜・飲み物）、運動した時間、朝の気分（5段階）、ひとこと。グラフ：2週間のねむりの帯（21時〜9時）、すいみん時間（目安：小学生9〜",
+  "id": "/seikatsu-rhythm/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
